@@ -589,6 +589,34 @@ entries:
   ms-catalogs-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:09.039417772Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-catalogs REST service
+    digest: ed73c2f29648ffd1cddd765e21bddff48b4b6669593fdd460f58d7b7e7e6d1de
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-catalogs-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-catalogs-rest-0.0.25/ms-catalogs-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:52.399639133Z"
     dependencies:
     - name: ms-base
@@ -1081,6 +1109,34 @@ entries:
   ms-electronicinvoicing-grpc:
   - apiVersion: v2
     appVersion: 0.0.1
+    created: "2026-12-20T15:16:09.223971256Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-electronicinvoicing-gRPC service
+    digest: 1f1903542d1cb10915262ddbe2fb7b4b1b817348b1e0a37b29f66fbfbcdde342
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - electronic-invoicing
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-electronicinvoicing-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-electronicinvoicing-grpc-0.0.2/ms-electronicinvoicing-grpc-0.0.2.tgz
+    version: 0.0.2
+  - apiVersion: v2
+    appVersion: 0.0.1
     created: "2026-11-10T00:03:04.382578794Z"
     dependencies:
     - name: ms-base
@@ -1108,6 +1164,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-electronicinvoicing-grpc-0.0.1/ms-electronicinvoicing-grpc-0.0.1.tgz
     version: 0.0.1
   ms-electronicinvoicing-rest:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2026-12-20T15:16:09.389384872Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-electronicinvoicing REST service
+    digest: 08c1363af4e34340a322167e717f63cc260b89f485743226768c35845f59d130
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - electronic-invoicing
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-electronicinvoicing-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-electronicinvoicing-rest-0.0.2/ms-electronicinvoicing-rest-0.0.2.tgz
+    version: 0.0.2
   - apiVersion: v2
     appVersion: 0.0.1
     created: "2026-11-10T00:03:04.539208948Z"
@@ -1139,6 +1223,34 @@ entries:
   ms-electronicinvoicing-worker:
   - apiVersion: v2
     appVersion: 0.0.1
+    created: "2026-12-20T15:16:09.552545674Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-electronicinvoicing Worker service
+    digest: 333bace4f089af3595adf4b4069156daa838bff94d3528aef1ada0125bf5b098
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - electronic-invoicing
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-electronicinvoicing-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-electronicinvoicing-worker-0.0.2/ms-electronicinvoicing-worker-0.0.2.tgz
+    version: 0.0.2
+  - apiVersion: v2
+    appVersion: 0.0.1
     created: "2026-11-10T00:03:04.736431874Z"
     dependencies:
     - name: ms-base
@@ -1166,6 +1278,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-electronicinvoicing-worker-0.0.1/ms-electronicinvoicing-worker-0.0.1.tgz
     version: 0.0.1
   ms-emails-grpc:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:09.739793672Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-emails-gRPC service
+    digest: a5fb3d3d0adeb00e5a1dc5a6e1970cfd606c3e271a2a6ae7f650ed1ec7f51318
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-emails-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-emails-grpc-0.0.25/ms-emails-grpc-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:52.6407098Z"
@@ -1645,6 +1785,34 @@ entries:
   ms-emails-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:09.925510787Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-tenants REST service
+    digest: 343767d380d8df565118481576bfd42da963f80c554532bddf22bf7e84071754
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-emails-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-emails-rest-0.0.25/ms-emails-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:52.848233274Z"
     dependencies:
     - name: ms-base
@@ -2120,6 +2288,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-emails-rest-0.0.1/ms-emails-rest-0.0.1.tgz
     version: 0.0.1
   ms-emails-worker:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:10.111390657Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-emails Worker service
+    digest: 9e4110839417dbd74f49d81c048b0007f46cb40467561cb45ea8d8bdba80bd8b
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-emails-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-emails-worker-0.0.25/ms-emails-worker-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:53.054937545Z"
@@ -2599,6 +2795,34 @@ entries:
   ms-filestorage-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:10.314486129Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-filestorage-gRPC service
+    digest: b6740b8daf1c45e73d2925a837051a14ca634b920ded261b8f4bdfd5cc712a2b
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - grpc
+    - api
+    - filestorage
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-filestorage-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-filestorage-grpc-0.0.25/ms-filestorage-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-10-04T18:49:42.05403936Z"
     dependencies:
     - name: ms-base
@@ -2626,6 +2850,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-filestorage-grpc-0.0.24/ms-filestorage-grpc-0.0.24.tgz
     version: 0.0.24
   ms-filestorage-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:10.502052219Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-filestorage REST service
+    digest: 96917c367305dcbb7935d1c3cb6cc3fe461f3f17e3b15aef3ec5acb5fe632638
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-filestorage-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-filestorage-rest-0.0.25/ms-filestorage-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:53.269102841Z"
@@ -3061,6 +3313,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-filestorage-rest-0.0.4/ms-filestorage-rest-0.0.4.tgz
     version: 0.0.4
   ms-filestorage-worker:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:10.680544673Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-filestorage Worker service
+    digest: d833607f6de619664f315dd7dc2e837ac382493ea3ca4a96a0683705378b2dd9
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-filestorage-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-filestorage-worker-0.0.25/ms-filestorage-worker-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:53.630100779Z"
@@ -3568,6 +3848,34 @@ entries:
   ms-licenses-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:10.951902017Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-licenses Worker service
+    digest: 5d3bb141354117be626d8c644e727ed163b71477e4f30ddea07cf20b83835b93
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-licenses-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-licenses-grpc-0.0.25/ms-licenses-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:53.838473081Z"
     dependencies:
     - name: ms-base
@@ -3679,6 +3987,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-licenses-grpc-0.0.20/ms-licenses-grpc-0.0.20.tgz
     version: 0.0.20
   ms-licenses-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:11.142944966Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-licenses REST service
+    digest: 9f711d48b3da6516f48712215ac950e05b221520271a9979ec6edef2fd49e5a4
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-licenses-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-licenses-rest-0.0.25/ms-licenses-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:54.075837768Z"
@@ -4158,6 +4494,34 @@ entries:
   ms-licenses-worker:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:11.3129673Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-licenses Worker service
+    digest: 5b37e7c734dacdbf8958e798ed09ea7487ee93cf9b26c30a0597e18a9525fb2e
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-licenses-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-licenses-worker-0.0.25/ms-licenses-worker-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:54.310661873Z"
     dependencies:
     - name: ms-base
@@ -4327,6 +4691,34 @@ entries:
   ms-locations-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:11.499011752Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-locations-gRPC service
+    digest: dd95465d3e742e1acd1316c44140e924faba3f568886737d4837abdba5dfa48f
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-locations-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-locations-grpc-0.0.25/ms-locations-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:54.529187189Z"
     dependencies:
     - name: ms-base
@@ -4494,6 +4886,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-locations-grpc-0.0.18/ms-locations-grpc-0.0.18.tgz
     version: 0.0.18
   ms-locations-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:11.704085769Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-locations REST service
+    digest: 5ef3697bddc65ba3bc700ddc86bbd365983a81bdbe089414a2acf33090493333
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-locations-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-locations-rest-0.0.25/ms-locations-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:54.762130784Z"
@@ -4973,6 +5393,34 @@ entries:
   ms-microsoftgraph-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:11.902601273Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-microsoftgraph REST service
+    digest: 906651d0b4dfce9b25457e4387b875b7f1e61446bb1a99242a2492b266c667bd
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-microsoftgraph-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-microsoftgraph-rest-0.0.25/ms-microsoftgraph-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:54.993189623Z"
     dependencies:
     - name: ms-base
@@ -5448,6 +5896,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-microsoftgraph-rest-0.0.1/ms-microsoftgraph-rest-0.0.1.tgz
     version: 0.0.1
   ms-microsoftgraph-worker:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.095957475Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-microsoftgraph Worker service
+    digest: 328dc6755cccfd5ad624b11bb822fe06148247a26fcb798522ffd7e6fa500dae
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-microsoftgraph-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-microsoftgraph-worker-0.0.25/ms-microsoftgraph-worker-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:55.301694152Z"
@@ -5927,6 +6403,34 @@ entries:
   ms-modules-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.259992153Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-modules-gRPC service
+    digest: 1fb70e31059d72f45012b8fc8642777e419210c916c48fdeb61aee0d2ae72918
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-modules-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-modules-grpc-0.0.25/ms-modules-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:55.837991679Z"
     dependencies:
     - name: ms-base
@@ -6038,6 +6542,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-modules-grpc-0.0.20/ms-modules-grpc-0.0.20.tgz
     version: 0.0.20
   ms-modules-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.444606484Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-modules REST service
+    digest: 92661e557a92f84bfa4353fa28443fdbf99b95cf9a2b101925188d88d1957051
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-modules-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-modules-rest-0.0.25/ms-modules-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:56.121469161Z"
@@ -6517,6 +7049,34 @@ entries:
   ms-notification-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.630023009Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-notification-gRPC service
+    digest: 7baa05c94467f99372aca03f887876eeffba21f1a2b4593a639c48138ab2a77e
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-notification-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-notification-grpc-0.0.25/ms-notification-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:56.45698843Z"
     dependencies:
     - name: ms-base
@@ -6770,6 +7330,34 @@ entries:
   ms-notification-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.828218526Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-payments REST service
+    digest: 1dea9fedaf086173a5b53554c97e9f1a10eae6adcaa05e68922a45c4462ce451
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-notification-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-notification-rest-0.0.25/ms-notification-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-09-08T19:51:09.734711313Z"
     dependencies:
     - name: ms-base
@@ -6797,6 +7385,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-notification-rest-0.0.24/ms-notification-rest-0.0.24.tgz
     version: 0.0.24
   ms-payments-grpc:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:12.986455253Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-payments-gRPC service
+    digest: e20db8ba1b80452be00e2a0cc7df2b1010f8c2b6f6d1ea55a448319d72fb4e61
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-payments-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-payments-grpc-0.0.25/ms-payments-grpc-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:56.832889824Z"
@@ -7276,6 +7892,34 @@ entries:
   ms-payments-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:13.142008804Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-payments REST service
+    digest: 63385f026934f699ec5b7ff0ac0de92ab0385401e131913162d7277af65519ed
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-payments-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-payments-rest-0.0.25/ms-payments-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:57.208822234Z"
     dependencies:
     - name: ms-base
@@ -7711,6 +8355,34 @@ entries:
   ms-payments-worker:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:13.310338223Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-payments Worker service
+    digest: 030994caa96c007f06a2ba8b5a14f0801775b0d47b7fbc4547d894dd48c65189
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-payments-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-payments-worker-0.0.25/ms-payments-worker-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:57.473826463Z"
     dependencies:
     - name: ms-base
@@ -8130,6 +8802,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-payments-worker-0.0.1/ms-payments-worker-0.0.1.tgz
     version: 0.0.1
   ms-rbac-grpc:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:13.46264565Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-rbac-gRPC service
+    digest: 15d99a3bdffc83e8a2d2d16ee4b1ff515313de4a641c297302999fa18e9687be
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-rbac-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-rbac-grpc-0.0.25/ms-rbac-grpc-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:57.818499422Z"
@@ -8609,6 +9309,34 @@ entries:
   ms-rbac-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:13.667128878Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-rbac REST service
+    digest: 0878e0d12c726e53d93ec88543c7dac2626cf18a0f55d95c4e706ad6783563c0
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-rbac-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-rbac-rest-0.0.25/ms-rbac-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:58.126035121Z"
     dependencies:
     - name: ms-base
@@ -9084,6 +9812,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-rbac-rest-0.0.1/ms-rbac-rest-0.0.1.tgz
     version: 0.0.1
   ms-roles-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.043370092Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-roles REST service
+    digest: 6b2a2747f1a36bb61fba3c03fe1be85bae029fcb8a6a6bb67c48b45209cff628
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-roles-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-roles-rest-0.0.25/ms-roles-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:58.410117735Z"
@@ -9563,6 +10319,34 @@ entries:
   ms-services-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.23362779Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-services-gRPC service
+    digest: e1063e4b9bb8d0a8d0fdff0fea46c129499cd63910f1700601dc11093bfc74c5
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-services-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-services-grpc-0.0.25/ms-services-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:58.713555875Z"
     dependencies:
     - name: ms-base
@@ -10038,6 +10822,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-services-grpc-0.0.1/ms-services-grpc-0.0.1.tgz
     version: 0.0.1
   ms-services-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.434960219Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-services REST service
+    digest: a61d6e960ad4aea9c0b0b2c45df5e1c3e84805f082358684dbee10c44dc6e49f
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-services-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-services-rest-0.0.25/ms-services-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:58.993775272Z"
@@ -10517,6 +11329,34 @@ entries:
   ms-tenants-grpc:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.615071183Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-tenants-gRPC service
+    digest: b7b3920f4c3c66de65b4f1b75bdfce81ccb04c9fb2a666cfd63092385635e6cb
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-tenants-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-tenants-grpc-0.0.25/ms-tenants-grpc-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:59.25226071Z"
     dependencies:
     - name: ms-base
@@ -10992,6 +11832,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-tenants-grpc-0.0.1/ms-tenants-grpc-0.0.1.tgz
     version: 0.0.1
   ms-tenants-rest:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.782881813Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-tenants REST service
+    digest: 7a5ae9a6d81225d1dd79bb5777d7c12bbd887e18d9b1fa39d412a93fc45d9246
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-tenants-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-tenants-rest-0.0.25/ms-tenants-rest-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:00:59.545878122Z"
@@ -11471,6 +12339,34 @@ entries:
   ms-tenants-worker:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:14.949223401Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-tenants Worker service
+    digest: 569fd5e24b5dff6dde652d73672f6a95c3774408414c838a5d642b2effaedeb6
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-tenants-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-tenants-worker-0.0.25/ms-tenants-worker-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:00:59.934832503Z"
     dependencies:
     - name: ms-base
@@ -11638,6 +12534,34 @@ entries:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-tenants-worker-0.0.18/ms-tenants-worker-0.0.18.tgz
     version: 0.0.18
   ms-users-grpc:
+  - apiVersion: v2
+    appVersion: 0.0.23
+    created: "2026-12-20T15:16:15.10763783Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-users-gRPC service
+    digest: d08734ec9f467ec3fe47367b8ff7db933149675dfac764e7e1830ad8963eaa43
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-users-grpc
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-users-grpc-0.0.25/ms-users-grpc-0.0.25.tgz
+    version: 0.0.25
   - apiVersion: v2
     appVersion: 0.0.23
     created: "2026-08-25T03:01:00.226288634Z"
@@ -12117,6 +13041,34 @@ entries:
   ms-users-rest:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:15.273569246Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-users REST service
+    digest: 3471238dfc93f32eeef263199f7e93b95a9a454a3093f3bc7fac7fcfd409f4bd
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-users-rest
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-users-rest-0.0.25/ms-users-rest-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:01:00.578408408Z"
     dependencies:
     - name: ms-base
@@ -12594,6 +13546,34 @@ entries:
   ms-users-worker:
   - apiVersion: v2
     appVersion: 0.0.23
+    created: "2026-12-20T15:16:15.522605599Z"
+    dependencies:
+    - name: ms-base
+      repository: https://www.codedesignplus.com/helm-charts/
+      version: 0.0.33
+    description: This is a Helm chart for the ms-users Worker service
+    digest: 0d625fdc67f425104ebea5b5aefea61d9a4565420e07845f93b7ad3679c96630
+    home: https://www.codedesignplus.com
+    icon: https://raw.githubusercontent.com/codedesignplus/helm-charts/refs/heads/main/logo.png
+    keywords:
+    - microservice
+    - rest
+    - api
+    - catalogs
+    - istio
+    maintainers:
+    - email: support@codedesignplus.com
+      name: Codedesignplus
+      url: https://www.codedesignplus.com
+    name: ms-users-worker
+    sources:
+    - https://github.com/codedesignplus/helm-charts
+    type: application
+    urls:
+    - https://github.com/codedesignplus/helm-charts/releases/download/ms-users-worker-0.0.25/ms-users-worker-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
+    appVersion: 0.0.23
     created: "2026-08-25T03:01:00.855049741Z"
     dependencies:
     - name: ms-base
@@ -13068,4 +14048,4 @@ entries:
     urls:
     - https://github.com/codedesignplus/helm-charts/releases/download/ms-users-worker-0.0.1/ms-users-worker-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-20T14:53:43.619427564Z"
+generated: "2026-12-20T15:16:15.524102505Z"
