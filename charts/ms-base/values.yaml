@@ -177,6 +177,10 @@ tolerations: []
 # For more information checkout: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/
 affinity: {}
 
+# This is for spreading the replicas across topology domains (zones, node pools).
+# For more information checkout: https://kubernetes.io/docs/concepts/scheduling-eviction/topology-spread-constraints/
+topologySpreadConstraints: []
+
 # This is for setting the Istio VirtualService.
 # For more information checkout: https://istio.io/latest/docs/reference/config/networking/virtual-service/
 virtualService: 
