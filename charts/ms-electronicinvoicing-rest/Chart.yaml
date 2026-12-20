@@ -17,9 +17,9 @@ maintainers:
     email: support@codedesignplus.com
     url: https://www.codedesignplus.com
 type: application
-version: 0.0.1
+version: 0.0.2
 appVersion: 0.0.1
 dependencies:
   - name: ms-base
-    version: 0.0.32
+    version: 0.0.33
     repository: "https://www.codedesignplus.com/helm-charts/"
